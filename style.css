@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+body {
+    background:purple;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    width: 1100px;
+    padding: 40px 60px;
+    background: whitesmoke;
+    border-radius: 6px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+    background: purple;
+}
+
+.logo ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+
+.logo ul li a {
+    text-decoration: none;
+    color: silver;
+    font-size: 14px;
+}
+
+.btn {
+    cursor: pointer;
+    border: 5px;
+    padding: 10px 20px;
+    background: purple;
+    color: whitesmoke;
+}
+
+
+.hero {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.content {
+    width: 45%;
+}
+
+
+.content h1 {
+    font-size: 58px;
+    line-height: 1.1;
+    color: black;
+}
+
+.content p {
+    margin: 15px 0;
+    line-height: 1.6;
+    color: silver;
+}
+
+.search-box {
+    margin-top: 20px;
+    display: flex;
+}
+
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 30px 0 0 30px;
+    outline:none;
+    border: 1.5px solid purple
+}
+
+
+.search-box button {
+    padding: 12px 25px;
+    border: none;
+    background: purple;
+    color: whitesmoke;
+    cursor: pointer;
+    border-radius: 0 30px 30px 0;
+}
+
+
+.social {
+    margin-top: 40px;
+}
+
+.social i {
+    margin-right: 15px;
+    font-size: 20px;
+    color:purple
+}
+
+.img-section {
+    width: 45%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: relative;
+}
